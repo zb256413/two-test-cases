@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 258" width="1040" height="258" role="img" aria-labelledby="title desc">
+  <title id="title">Sixteen bytes in one CSV record</title>
+  <desc id="desc">The three interior boundaries of the four-byte compass character fall after bytes four, five and six. Three other cuts can divide a doubled quote, a CRLF inside the field or the CRLF ending the row.</desc>
+  <rect width="1040" height="258" rx="15" fill="#f4f7f7"/>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#122c37">
+    <text x="42" y="46" font-size="27" font-weight="bold">16 bytes, 15 places to cut</text>
+    <text x="996" y="44" text-anchor="end" fill="#536672" font-size="19">UTF-8 · hexadecimal</text>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif" text-anchor="middle" fill="#233e4d" font-size="19">
+    <text x="70" y="100">7</text>
+    <text x="130" y="100">,</text>
+    <text x="190" y="100">&quot;</text>
+    <text x="340" y="100">U+1F9ED</text>
+    <text x="490" y="100">,</text>
+    <text x="580" y="100">literal &quot;</text>
+    <text x="700" y="100">field CRLF</text>
+    <text x="790" y="100">&quot;</text>
+    <text x="850" y="100">,</text>
+    <text x="940" y="100">row CRLF</text>
+    <path d="M220 115v-5h240v5 M520 115v-5h120v5 M640 115v-5h120v5 M880 115v-5h120v5" fill="none" stroke="#597284" stroke-width="1.5"/>
+  </g>
+  <g font-family="Consolas, monospace" font-size="24" font-weight="bold" text-anchor="middle" fill="#0c2c3d">
+    <rect x="42" y="121" width="56" height="52" rx="5" fill="#e2e8ea"/>
+    <text x="70" y="155">37</text>
+    <rect x="102" y="121" width="56" height="52" rx="5" fill="#e2e8ea"/>
+    <text x="130" y="155">2C</text>
+    <rect x="162" y="121" width="56" height="52" rx="5" fill="#e2e8ea"/>
+    <text x="190" y="155">22</text>
+    <rect x="222" y="121" width="56" height="52" rx="5" fill="#ffe0cf"/>
+    <text x="250" y="155">F0</text>
+    <rect x="282" y="121" width="56" height="52" rx="5" fill="#ffe0cf"/>
+    <text x="310" y="155">9F</text>
+    <rect x="342" y="121" width="56" height="52" rx="5" fill="#ffe0cf"/>
+    <text x="370" y="155">A7</text>
+    <rect x="402" y="121" width="56" height="52" rx="5" fill="#ffe0cf"/>
+    <text x="430" y="155">AD</text>
+    <rect x="462" y="121" width="56" height="52" rx="5" fill="#e2e8ea"/>
+    <text x="490" y="155">2C</text>
+    <rect x="522" y="121" width="56" height="52" rx="5" fill="#d5e6ff"/>
+    <text x="550" y="155">22</text>
+    <rect x="582" y="121" width="56" height="52" rx="5" fill="#d5e6ff"/>
+    <text x="610" y="155">22</text>
+    <rect x="642" y="121" width="56" height="52" rx="5" fill="#d5e6ff"/>
+    <text x="670" y="155">0D</text>
+    <rect x="702" y="121" width="56" height="52" rx="5" fill="#d5e6ff"/>
+    <text x="730" y="155">0A</text>
+    <rect x="762" y="121" width="56" height="52" rx="5" fill="#e2e8ea"/>
+    <text x="790" y="155">22</text>
+    <rect x="822" y="121" width="56" height="52" rx="5" fill="#e2e8ea"/>
+    <text x="850" y="155">2C</text>
+    <rect x="882" y="121" width="56" height="52" rx="5" fill="#d5e6ff"/>
+    <text x="910" y="155">0D</text>
+    <rect x="942" y="121" width="56" height="52" rx="5" fill="#d5e6ff"/>
+    <text x="970" y="155">0A</text>
+  </g>
+  <g fill="none" stroke-width="2">
+    <path d="M280 117v77h120v-77 M340 117v89" stroke="#b04418"/>
+    <path d="M580 117v77h360v-77 M700 117v77 M760 194v12" stroke="#244e9a"/>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="bold" text-anchor="middle">
+    <text x="340" y="231" fill="#983b12">Cuts inside the compass</text>
+    <text x="760" y="231" fill="#234982">Cuts inside quotes or line breaks</text>
+  </g>
+</svg>

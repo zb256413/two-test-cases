@@ -1,0 +1,41 @@
+{
+  "bytes": 16,
+  "cutAfterByteFive": {
+    "separate": [
+      [
+        "7",
+        "\uFFFD\uFFFD\uFFFD,\"\r\n",
+        ""
+      ]
+    ],
+    "streaming": [
+      [
+        "7",
+        "🧭,\"\r\n",
+        ""
+      ]
+    ]
+  },
+  "allPartitions": {
+    "schedules": 32768,
+    "separateWrong": 28672,
+    "wrongButSameShape": 28672,
+    "streamingWrong": 0
+  },
+  "blockOffsets64": {
+    "schedules": 64,
+    "separateWrong": 3,
+    "wrongButSameShape": 3,
+    "streamingWrong": 0
+  },
+  "invalidTail": {
+    "oneChunk": {
+      "emitted": 0,
+      "error": "TypeError"
+    },
+    "twoChunks": {
+      "emitted": 1,
+      "error": "TypeError"
+    }
+  }
+}
